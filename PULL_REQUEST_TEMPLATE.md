@@ -12,9 +12,9 @@ Please also include relevant motivation and context. List any dependencies that 
 _Please describe the tests that you ran to verify your changes.
 Please also list any relevant details for your test configuration_
 e.g.
-- [ ] Local unit tests (added a test?) 
-- [ ] Has passed CI
-- [ ] Ran locally 
+- [ ] Ran tests locally/through CI
+- [ ] Added a new test 
+- [ ] Ran the app/library locally 
 
 ## Additonal Checklist:
 
