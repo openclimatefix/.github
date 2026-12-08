@@ -16,7 +16,7 @@ e.g.
 - [ ] Added a new test 
 - [ ] Ran the app/library locally 
 
-## Additonal Checklist:
+## Additional Checklist:
 
 - [ ] My code follows [OCF's coding style guidelines](https://github.com/openclimatefix/.github/blob/main/coding_style.md)
 - [ ] I have performed a self-review of my own code
